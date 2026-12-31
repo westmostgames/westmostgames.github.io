@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Westmost Games</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Westmost Games makes games for iPhone. Lisbon Zero, a zombie shooter set in Lisbon, Paris and Miami, is coming soon to the App Store.">
+<meta name="theme-color" content="#0b2733">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2733'/%3E%3Cpath d='M10 36a22 22 0 0 1 44 0z' fill='%23ff8a4c'/%3E%3Cpath d='M14 43h36M20 50h24' stroke='%23ff8a4c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Saira;src:url(saira.woff2) format("woff2");font-weight:100 900;font-stretch:50% 125%;font-display:swap}
+:root{color-scheme:dark;--mar:#0b2733;--fundo:#071b24;--tinta:#fff3e2;--suave:#b9cbd0;--sol:#ff8a4c;--margem:max(6vw,20px);--letra:clamp(50px,12.4vw,172px)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:18px/1.55 Saira,"Avenir Next",Arial,sans-serif;overflow-x:clip}
+h1,h2,p,figure{margin:0}img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--sol);outline-offset:4px}
+
+/* o sol a pôr-se na ponta oeste: encostado à esquerda, cortado pela linha do mar */
+header{--linha:min(62vh,430px);position:relative;overflow:hidden;height:calc(var(--linha) + 200px);background:linear-gradient(#1b4152,#80606a 42%,#dd7a52 76%,#ffb273) top/100% var(--linha) no-repeat,var(--mar)}
+header::before{content:"";position:absolute;width:min(74vw,560px);aspect-ratio:1;border-radius:50%;left:calc(min(74vw,560px)*-.36);top:calc(var(--linha) - min(74vw,560px)*.44);background:linear-gradient(#ffe0a8,#ffb066 45%)}
+header::after{content:"";position:absolute;inset:var(--linha) 0 0;background:linear-gradient(90deg,#ff9a58 0,#ff9a5800 min(60vw,460px)) 0 calc(var(--letra)*.7)/100% 5px no-repeat,linear-gradient(90deg,#ff9a58bb 0,#ff9a5800 min(48vw,360px)) 0 calc(var(--letra)*.7 + 24px)/100% 4px no-repeat,linear-gradient(90deg,#ff9a5877 0,#ff9a5800 min(36vw,250px)) 0 calc(var(--letra)*.7 + 54px)/100% 3px no-repeat,linear-gradient(var(--mar),#0f3140)}
+h1{position:absolute;z-index:1;left:var(--margem);right:var(--margem);top:var(--linha);font-weight:750;font-size:var(--letra);line-height:.74;letter-spacing:-.025em;font-stretch:112%}
+h1 span{display:block;position:absolute;left:0;margin-left:-.05em}
+h1 span:first-child{bottom:0;margin-bottom:-.004em;color:var(--mar)}
+h1 span+span{top:.2em;font-size:.44em;font-weight:500;font-stretch:125%;letter-spacing:0}
+header p{position:absolute;z-index:1;right:var(--margem);bottom:34px;font-size:clamp(17px,2.2vw,22px);text-align:right;max-width:26em;text-wrap:balance}
+
+.jogo{position:relative;background:#1d1529}
+.jogo>img{min-height:300px;max-height:640px;object-fit:cover;object-position:36% 40%}
+.jogo .texto{padding:30px var(--margem) 44px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:14px 6vw;align-items:start}
+h2{font-size:clamp(46px,8.4vw,104px);line-height:.86;font-weight:800;text-transform:uppercase;letter-spacing:-.01em}
+h2 span{display:block;font-stretch:50%}h2 span+span{font-stretch:125%}
+.jogo p{max-width:34em;font-size:clamp(18px,1.9vw,21px)}.jogo p+p{margin-top:14px}
+.loja{display:inline-block;margin-top:22px;font-weight:700;color:#ffb27a}
+.fotos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#1d1529}
+
+footer{padding:52px var(--margem) 60px;display:flex;flex-wrap:wrap;gap:16px 48px;align-items:baseline;justify-content:space-between}
+footer .mail{font-size:clamp(20px,3.6vw,34px);font-weight:650;overflow-wrap:anywhere}
+footer .fim{color:var(--suave)}
+@media (max-width:700px){.jogo .texto{grid-template-columns:minmax(0,1fr)}.fotos{grid-template-columns:minmax(0,1fr)}header{--linha:min(54vh,340px);height:calc(var(--linha) + 190px)}}
+</style>
+</head>
+<body>
+<header>
+  <h1 aria-label="Westmost Games"><span>Westmost</span><span>Games</span></h1>
+  <p>Games for iPhone, made at the western edge of Europe.</p>
+</header>
+<main>
+  <section class="jogo" aria-labelledby="lz">
+    <img src="lisbon-zero.jpg" width="2000" height="714" alt="A bullet in slow motion flies towards zombies beside a carousel on a wet square in Paris">
+    <div class="texto">
+      <h2 id="lz" aria-label="Lisbon Zero"><span>Lisbon</span><span>Zero</span></h2>
+      <div>
+        <p>It started in Lisbon. In three days Paris and Miami were lost too. They walled the cities off and walked away, and you were left inside.</p>
+        <p>A zombie shooter where you can follow the bullet all the way to the target. Free to play, paid for by ads.</p>
+        <span class="loja">Coming soon to the App Store</span>
+      </div>
+    </div>
+    <div class="fotos">
+      <img src="lisbon.jpg" width="1200" height="554" loading="lazy" alt="Two pistols firing at zombies in the main square of Lisbon at dusk">
+      <img src="gargoyle.jpg" width="1200" height="554" loading="lazy" alt="The Gargoyle, a boss with stone wings, in Paris at night">
+      <img src="miami.jpg" width="1200" height="554" loading="lazy" alt="Zombies around a red convertible on Ocean Drive in Miami">
+    </div>
+  </section>
+</main>
+<footer>
+  <a class="mail" href="mailto:westmostgames@gmail.com">westmostgames@gmail.com</a>
+  <a class="fim" href="lisbon-zero/">Lisbon Zero: support and privacy</a>
+</footer>
+</body>
+</html>
